@@ -20,6 +20,10 @@ jobs:
           distribution: 'zulu'
           java-version: '11'
 
+      - name: Install mtools
+        shell: bash
+        run: sudo apt-get update && sudo apt-get install -y mtools
+
       - name: Test Java Compiler
         shell: bash
         run: javac -version
